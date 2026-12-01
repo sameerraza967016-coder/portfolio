@@ -1,0 +1,177 @@
+*{
+    margin-left: 0%;
+    margin-top: 0%;
+    margin-right: 0%;
+}
+a{
+display: inline-block;
+margin-right: 15px;
+margin-top:7px;
+margin-left: 10px;
+}
+.nav{
+    height: 2rem;
+    background-color: #1c2541;
+    display: flex;
+    border-radius: 20px;
+    width: 450px;
+
+
+}
+body{
+    background-color:#000c2d;
+    color: white;
+}
+.homepage{
+    margin-top: 2rem;
+    margin-left: 2rem;
+}
+.homepage1{
+    display: flex;
+}
+.homepage2{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    width: 300px;
+
+}
+.picture{
+    display: flex;
+    margin-top: 1rem;
+    margin-left: 2rem;
+    width: 250px;
+    height: 250px;
+    background-size: cover;
+
+}
+.aboutme{
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+.link{
+    margin-top: 1rem;
+    height: 3rem;
+    background-color: #1c2541;
+    color: rgb(7, 7, 8);
+    font-size: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+i{
+    font-size: 40px;
+}
+.Skills {
+   
+    display: flex;
+    gap: 15px;
+    height: 12rem;
+    justify-content: center;
+    margin-top: 2rem;
+    
+}
+
+.skill1 img{
+
+    border-radius: 20px;
+    height: 10rem;
+    width:15rem;
+  
+    background-size: cover;
+    transition:5s;
+}
+.skill1:hover{
+    transform: scale(1.05);
+}
+.skill2:hover{
+    transform: scale(1.05);
+}
+.Skills1{
+   
+    display: flex;
+    gap: 15px;
+    height: 12rem;
+    justify-content: center;
+    margin-top: 2rem;
+
+}
+.skill2 img{
+
+    border-radius: 20px;
+    height: 10rem;
+    width:15rem;
+  
+    background-size: cover;
+    background-image: ;
+}
+.my{
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 4rem;
+}
+.skillf{
+    height: 10rem;
+    text-align: center;
+    background-color: #1c2541;
+    
+}
+.Ed{
+    text-align: center;
+    
+}
+.education1{
+    height: 8rem;
+    border-radius: 20px;
+    
+
+}
+.A{
+ margin: 2rem;
+}
+.B{
+    margin-left: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+.p1{
+    text-align: center;
+    margin-top: 1rem;
+    background-color: rgb(9, 9, 20);
+    border-radius: 20px;
+}
+.project1 img{
+    width: 10rem;
+    height: 10rem;
+    background-color: blue;
+    border-radius: 50%;
+    margin-top: 1rem;
+    
+
+}
+.lin{
+    margin-top: 2rem;
+    margin-left: 1rem;
+}
+.picp{
+    display: flex;
+}
+.contact{
+    margin-top: 1rem;
+    gap: 1rem;
+}
+.finalfooter{
+    margin-top: 2rem;
+    background-color: #1c2541;
+}
+.marksheet2{
+    background-color:#061023;
+}
+.marksheet1{
+    background-color: #091834;
+}
+.F{
+    background-color: #123068;
+}
+.D{
+    background-color:#0F2857;
+}
